@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "split-fair",
+    "name": "Split fair",
     "slug": "split-fair",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -12,6 +12,8 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.chloebeukman.splitfair",
+      "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -40,6 +42,13 @@
         }
       ]
     ],
-    "experiments": {}
+    "experiments": {},
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "cb2a061a-14ec-4d37-9b86-c05fed985ba4"
+      }
+    },
+    "owner": "chloebeukman"
   }
 }
